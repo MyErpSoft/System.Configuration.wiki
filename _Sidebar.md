@@ -1,3 +1,6 @@
-[About]
-[License]
-[ContactMe]
+### Navigation
+
+* About
+  * [[About Project]]
+  * [[License]]
+  * [[ContactMe]]
