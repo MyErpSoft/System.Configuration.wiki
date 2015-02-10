@@ -9,7 +9,7 @@
 </Window>
 ```
 
-In this example,`w02` base object is `w01`, so,`w02` Size property is 400,500,Text property is override, is `My new window`
+In the example above,`w02` base object is `w01`, so,`w02` Size property is 400,500,Text property is override,value is `My new window`
 
 ```xml
 <Window oid='w01'>
@@ -32,4 +32,6 @@ In this example,`w02` base object is `w01`, so,`w02` Size property is 400,500,Te
     <Text>Search now...</Text>
 </TextBox>
 ```
-
+In the example above,`w02` base object is `w01`, but I hope change `t01` text property. 
+In classic object-oriented programming, you need `t02`  inherit from `t01`, `w02` inherit from `w01`,and remove t01 from the Controls collection property,and add new t01 to Controls.
+In this solution, when the `w02` inherit from `w01`, automatically create a layer(name is `w02`).
