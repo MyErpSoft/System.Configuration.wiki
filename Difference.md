@@ -3,3 +3,19 @@ And inheritance is very similar, but the difference is that inheritance is to cr
 
 二次开发，实际上就是对已有的成果进行修正，例如，修改现有对象的属性，或新增一个对象。
 与继承很类似，但区别在于，继承是创建一个新的对象修改，并不影响原对象，但二次开发没有创建新对象，修改影响了原对象。
+
+`basic.xml`
+```xml
+<Column oid='c02'>
+  <Name>EmployeeName</Name>
+  <DbType>string</DbType>
+  <Size>60</Size>
+</Column>
+```
+
+`diff.xml`
+```xml
+<Column oid='c02' action='edit'>
+  <Size>20</Size>
+</Column>
+```
