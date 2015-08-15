@@ -4,18 +4,40 @@ And inheritance is very similar, but the difference is that inheritance is to cr
 二次开发，实际上就是对已有的成果进行修正，例如，修改现有对象的属性，或新增一个对象。
 与继承很类似，但区别在于，继承是创建一个新的对象修改，并不影响原对象，但二次开发没有创建新对象，修改影响了原对象。
 
-`basic.xml`
+`DiffTest_1.dcxml`
 ```xml
-<Column oid='c02'>
-  <Name>EmployeeName</Name>
-  <DbType>string</DbType>
-  <Size>60</Size>
-</Column>
+<?xml version="1.0" encoding="utf-8" ?>
+<x:ObjectContainer
+               xmlns="clr-namespace:System.Configuration.Core.Tests,System.Configuration.Core.Tests"
+               xmlns:x="http://schemas.myerpsoft.com/configuration/2015"
+               x:namespace="company.erp.demo">
+
+  <Window x:name="f1" >
+    <Text>demo1</Text>
+  </Window>
+
+  <Window x:name="f3" >
+    <Text>demo3</Text>
+  </Window>
+  
+</x:ObjectContainer>
 ```
 
-`diff.xml`
+`DiffTest_2.dcxml`
 ```xml
-<Column oid='c02' action='edit'>
-  <Size>20</Size>
-</Column>
+<?xml version="1.0" encoding="utf-8" ?>
+<x:ObjectContainer
+               xmlns="clr-namespace:System.Configuration.Core.Tests,System.Configuration.Core.Tests"
+               xmlns:x="http://schemas.myerpsoft.com/configuration/2015"
+               x:namespace="company.erp.demo">
+
+  <Window x:name="f2" >
+    <Text>demo2</Text>
+  </Window>
+
+  <Window x:name="f3" x:action="edit">
+    <Text>demo3 new</Text>
+  </Window>
+  
+</x:ObjectContainer>
 ```
