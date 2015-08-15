@@ -1,15 +1,21 @@
 ```xml
-<Window oid='w01'>
-   <Text>My window</Text>
-   <Size>400,500</Size>
-</Window>
-    
-<Window oid='w02' base='w01'>
-    <Text>My new window</Text>
-</Window>
+<x:ObjectContainer
+               xmlns="clr-namespace:System.Configuration.Core.Tests,System.Configuration.Core.Tests"
+               xmlns:x="http://schemas.myerpsoft.com/configuration/2015"
+               x:namespace="company.erp.demo">
+
+  <Window x:name="baseWindow" >
+    <Text>Hello, World!</Text>
+  </Window>
+
+  <Window x:name="newWindow" x:base="baseWindow" >
+    <Text>Hello, It's new World!</Text>
+  </Window>
+
+</x:ObjectContainer>
 ```
 
-In the example above,`w02` base object is `w01`, so,`w02` Size property is 400,500,Text property is override,value is `My new window`
+In the example above,`newWindow` base object is `baseWindow`, so,Text property is override,value is `Hello, It's new World!`
 
 ```xml
 <Window oid='w01'>
