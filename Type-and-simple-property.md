@@ -1,8 +1,15 @@
 ```xml
-<DbColumn>
-  <Name>EmployeeId</Name>
-  <DbType>int32</DbType>
-</DbColumn>
+<?xml version="1.0" encoding="utf-8" ?>
+<x:ObjectContainer
+               xmlns="clr-namespace:System.Configuration.Core.Tests,System.Configuration.Core.Tests"
+               xmlns:x="http://schemas.myerpsoft.com/configuration/2015"
+               x:namespace="company.erp.demo">
+
+  <Window x:name="frmMain" >
+    <Text>Hello, World!</Text>
+  </Window>
+
+</x:ObjectContainer>
 ```
 
-In this example,`DbColumn` is type,`Name` and `DbType` is simple property.
+In this example,`Window` is type,`Text` is simple property.
