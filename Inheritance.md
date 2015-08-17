@@ -15,7 +15,7 @@
 </x:ObjectContainer>
 ```
 
-In the example above,`newWindow` base object is `baseWindow`, so,Text property is override,value is `Hello, It's new World!`
+在上面的例子中,`newWindow` 继承自 `baseWindow`, 而且他还重载了`Text`属性，新的值是`Hello, It's new World!`。如果我们没有重载他，那么他仍然是基类的`Hello, World!`。
 
 ```xml
 <Window oid='w01'>
