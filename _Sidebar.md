@@ -1,7 +1,7 @@
 ### Navigation
 
 * About
-  * [[About Project]]
+  * [[Home]]
   * [[License]]
   * [[ContactMe]]
 * Core
