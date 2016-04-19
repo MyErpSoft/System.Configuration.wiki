@@ -18,7 +18,7 @@
 
 要加载此配置文件，将此文件存放到c:\test\testPackage目录下，文件以dcxml为后缀，文件名任意。然后创建一个仓库对象指向c:\test，然后使用一个工作区就可以读取他。
 
-```cshape
+```csharp
 Repository rep = new Repository("c:\\test");
 ConfigurationWorkspace wp = new ConfigurationWorkspace(rep);
 Window win = (Window)wp.GetObject(new QualifiedName("company.erp.demo", "frmMain", "testPackage"));
