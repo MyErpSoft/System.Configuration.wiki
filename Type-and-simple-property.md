@@ -25,6 +25,6 @@ Window win = (Window)wp.GetObject(new QualifiedName("company.erp.demo", "frmMain
 Assert.AreEqual<string>("Hello, World!", win.Text);
 ```
 
-要运行这个例子，可以找到测试用例项目，有个`BasicTest.cs`，在那里你可以看到如何将这个配置文件加载成`Window`对象。
+你也可以在测试用例项目中找到`BasicTest.cs`，调试此测试用例了解如何将这个配置文件加载成`Window`对象。
 
 
